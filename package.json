@@ -12,7 +12,7 @@
         "antd": "^3.24.2",
         "axios": "^0.19.0",
         "bootstrap": "^4.3.1",
-        "chart.js": "2.7.3",
+        "chart.js": "2.9.4",
         "classnames": "^2.2.6",
         "formik": "^2.0.3",
         "formik-reactstrap-widgets": "^0.8.0",
